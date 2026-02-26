@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Rápido & Seguro Logística</title>
+
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg- bg-gradient min-vh-100 d-flex flex-column">
+
+   
+   <nav class="navbar bg-secondary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light" href="#">Rápido & Seguro</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Perfil</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+              Sobre
+            </a>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Procurar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+
+    
+      <img src="./unnamed.jpg" alt="Logotipo da Empresa" class="card-img-top rounded w-50 mx-auto mt-3" style="max-height: 350px;"
+      >
+    <main class="container flex-grow-1 d-flex justify-content-center align-items-center py-4">
+
+        <div class="w-100" style="max-width: 420px;">
+
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-body p-4 p-md-5">
+
+                    <h2 class="text-center text-success fw-bold mb-4 ">
+                        Acesso ao Sistema
+                    </h2>
+
+                    <form>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">E-mail</label>
+                            <input type="email" class="form-control form-control-lg"
+                                id="email" placeholder="Digite seu e-mail" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="senha" class="form-label fw-semibold">Senha</label>
+                            <input type="password" class="form-control form-control-lg"
+                                id="senha" placeholder="Digite sua senha" required>
+                        </div>
+
+                        <div class="text-end mb-3">
+                            <a href="#" class="small text-decoration-none text-success">Esqueci minha senha</a>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success btn-lg fw-semibold">
+                                Entrar
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-secondary text-light text-center py-3 mt-auto">
+        <small>© 2026 Rápido & Seguro Logística - Todos os direitos reservados.</small>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
